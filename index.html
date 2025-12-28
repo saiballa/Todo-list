@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Todo List</h1>
+
+    <div id="actionfield">
+      <div>
+        <input type="text" id="productName" placeholder="Enter product name" />
+        <input type="number" id="productPrice" placeholder="Enter price" />
+        <button id="addNewProduct" onclick="addProducts()">Add Product</button>
+      </div>
+      <div>
+        <input type="text" id="searchName" placeholder="search product name"/>
+        <button id="searchProduct" onclick="searchItem()">search</button> 
+      </div>
+    </div>
+
+  
+  <!-- <button onclick="viewAllItems()">view all items</button> -->
+
+  <div id="tableContainer">
+        <h2>Stored Products:</h2>
+    <table>
+        <tr>
+            <th>Index</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Options</th>
+        </tr>
+    </table>
+    <!-- 2nd table -->
+    <table></table>
+  </div>
+
+  <!-- Details Modal -->
+  <div id="detailsModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h3>Menu Details</h3>
+      <p id="detailName"></p>
+      <p id="detailPrice"></p>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
